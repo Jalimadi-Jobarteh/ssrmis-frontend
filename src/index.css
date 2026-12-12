@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Our own colour. Now we can write bg-navy, text-navy, border-navy anywhere. */
+@theme {
+  --color-navy: #1f1a7a;
+}
+
+body {
+  background: #f3f4f9;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}

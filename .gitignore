@@ -1,0 +1,18 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+*.log
+
+# Test and coverage reports
+coverage/
+playwright-report/
+test-results/
+
+# Local deployment configuration
+.vercel/
+
+# Operating system files
+.DS_Store
+Thumbs.db
